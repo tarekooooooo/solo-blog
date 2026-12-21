@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;background:#071426;color:#eef4fb;line-height:1.9}
+a{color:#38d6ff;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:auto;padding:0 16px}
+header.site{background:#0a1d38;border-bottom:1px solid #1c3a5e;position:sticky;top:0;z-index:9}
+.nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:12px 16px;max-width:920px;margin:auto}
+.logo{font-size:1.5rem;font-weight:900;color:#fff}.logo b{color:#ffb02e}
+.nav a{color:#cfe3f5;font-weight:700;font-size:.95rem}
+.hero{padding:44px 0 10px}.hero h1{font-size:2rem;line-height:1.4;margin:.2em 0}
+.muted{color:#a9bfd4}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:20px 0 40px}
+.card{background:#0d2242;border:1px solid #1c3a5e;border-radius:16px;padding:18px}
+.card h2,.card h3{font-size:1.1rem;line-height:1.6;margin:.4em 0}.card h2 a,.card h3 a{color:#fff}
+.badge{background:#12325c;color:#9fe6ff;border-radius:99px;padding:2px 10px;font-size:.8rem;font-weight:800}
+.meta{color:#a9bfd4;font-size:.85rem;display:flex;gap:10px;flex-wrap:wrap}
+article.post{padding:28px 0 40px}article.post h1{font-size:1.8rem;line-height:1.5}
+article.post h2{font-size:1.25rem;margin-top:1.4em;color:#ffd27a}
+.crumbs{font-size:.9rem;color:#a9bfd4;padding-top:18px}
+.tags span{background:#12325c;border-radius:99px;padding:2px 10px;font-size:.8rem;margin-inline-end:6px}
+.product-box{background:#10294e;border:1px solid #ffb02e;border-radius:14px;padding:16px;margin:20px 0}
+.buy{display:inline-block;background:#ffb02e;color:#071426;font-weight:900;border-radius:11px;padding:9px 18px;margin-top:8px}
+.source{color:#a9bfd4;font-size:.92rem;border-top:1px solid #1c3a5e;padding-top:12px}
+.related{background:#0d2242;border:1px solid #1c3a5e;border-radius:14px;padding:16px;margin:24px 0}
+footer.site{border-top:1px solid #1c3a5e;padding:26px 0;color:#a9bfd4;font-size:.92rem}
+footer.site a{margin-inline-end:14px}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding:16px 0}
+.catcard{background:#0d2242;border:1px solid #1c3a5e;border-radius:14px;padding:16px;color:#fff;font-weight:800}
