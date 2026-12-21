@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ساهم في المدونة | مدونة SOLO</title>
+<meta name="description" content="مدونة SOLO مفتوحة المصدر: ساهم بمقال أو تصحيح عبر GitHub بشروط نشر واضحة، أهمها الأصالة والمصادر الموثوقة وألا يتجاوز تشابه المقال 50% مع مقال موجود.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://blog.solostor.com.ly/contribute/">
+<link rel="alternate" hreflang="ar" href="https://blog.solostor.com.ly/contribute/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مدونة SOLO">
+<meta property="og:title" content="ساهم في المدونة | مدونة SOLO">
+<meta property="og:description" content="مدونة SOLO مفتوحة المصدر: ساهم بمقال أو تصحيح عبر GitHub بشروط نشر واضحة، أهمها الأصالة والمصادر الموثوقة وألا يتجاوز تشابه المقال 50% مع مقال موجود.">
+<meta property="og:url" content="https://blog.solostor.com.ly/contribute/">
+<meta property="og:locale" content="ar_LY">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><nav class="nav" aria-label="التنقل الرئيسي">
+<a class="logo" href="/">SOLO <b>مدونة</b></a>
+<a href="/">الرئيسية</a>
+<a href="/category/games/">🎮 ألعاب</a><a href="/category/topup/">💎 شحن وبطاقات</a><a href="/category/phones/">📱 هواتف</a><a href="/category/ai/">🤖 ذكاء اصطناعي</a><a href="/category/money/">💰 ربح أونلاين</a><a href="/category/trend/">📈 الترند</a><a href="/category/shop/">🛒 تسوّق ذكي</a>
+<a href="/contribute/">✍️ ساهم</a>
+<a href="https://solostor.base44.app" rel="noopener">متجر SOLO</a>
+</nav></header>
+<main class="wrap">
+<article class="post">
+<h1>ساهم في المدونة</h1>
+<p>مدونة SOLO مفتوحة المصدر على طريقة ويكيبيديا: أي شخص يستطيع أن يقترح مقالاً أو يصحّح معلومة أو يطوّر الكود، بشرط الالتزام بقواعد النشر أدناه. كل مساهمة تُراجع تحريرياً قبل النشر، ويُذكر اسم صاحبها.</p>
+<h2>كيف تساهم؟</h2>
+<ol>
+<li><strong>عبر GitHub (الطريقة الأساسية):</strong> افتح مستودع المدونة <a href="https://github.com/tarekooooooo/solo-blog" rel="noopener">tarekooooooo/solo-blog</a>، اعمل Fork، أنشئ فرعاً جديداً، أضف مقالك كصفحة في <code>articles/&lt;slug&gt;/index.html</code> بنفس بنية المقالات الحالية، ثم افتح Pull Request.</li>
+<li><strong>اقتراح موضوع:</strong> إن لم ترد الكتابة بنفسك، افتح Issue في المستودع بعنوان الموضوع ولماذا يبحث عنه الناس ومصادرك المقترحة.</li>
+<li><strong>تصحيح خطأ:</strong> افتح Issue أو Pull Request يوضح المعلومة الخاطئة والصواب مع مصدر موثوق.</li>
+</ol>
+<h2>شروط النشر</h2>
+<ul>
+<li><strong>محتوى أصلي:</strong> مكتوب بكلماتك. لا نسخ من مواقع أخرى، ولا إعادة صياغة سطحية لنص منشور.</li>
+<li><strong>قاعدة عدم التكرار:</strong> لا يُنشر أي مقال تزيد نسبة تشابهه عن <strong>50%</strong> مع مقال موجود في المدونة. شغّل أداة فحص التشابه قبل فتح طلب الدمج (انظر أدناه)، وأرفق نتيجتها في وصف الطلب.</li>
+<li><strong>مصادر موثوقة:</strong> كل معلومة أو رقم أو سعر له مصدر مذكور في نهاية المقال، ويفضّل المصدر الرسمي الأول.</li>
+<li><strong>لا ادعاءات مزيفة:</strong> لا أسعار أو مواعيد أو وعود ربح غير موثقة، ولا عناوين مضللة.</li>
+<li><strong>لا سبام:</strong> لا مقالات هدفها الوحيد الإعلان أو الروابط. روابط الشراء بالعمولة مسموحة فقط مع إفصاح واضح وشرح حقيقي للمنتج.</li>
+<li><strong>جودة عربية:</strong> لغة سليمة واضحة، عناوين فرعية، وفقرات قصيرة يسهل قراءتها على الهاتف.</li>
+<li><strong>المراجعة والفضل:</strong> كل مساهمة تمر بمراجعة تحريرية قبل الدمج، ويُحفظ اسم الكاتب في المقال وفي سجل Git.</li>
+</ul>
+<h2>فحص التشابه قبل النشر</h2>
+<p>في المستودع أداة <code>tools/check_similarity.py</code> تقارن مقالك الجديد بكل المقالات المنشورة وتحسب نسبة التشابه. إن تجاوزت 50% مع أي مقال موجود تُرفض المساهمة حتى تُعاد كتابتها بزاوية ومحتوى مختلفين فعلاً:</p>
+<p><code>python3 tools/check_similarity.py articles/my-new-article/index.html</code></p>
+<h2>ترخيص مساهمتك</h2>
+<p>بنشرك في المدونة توافق على ترخيص محتواك بموجب <a href="/license/">CC BY-SA 4.0</a> والكود بموجب MIT، مثل بقية المدونة، حتى يبقى المحتوى حراً قابلاً لإعادة الاستخدام مع نسبة الفضل.</p>
+<p>راجع أيضاً <a href="/editorial-policy/">سياسة النشر والتحرير</a> قبل إرسال أول مساهمة.</p>
+</article>
+</main>
+<footer class="site"><div class="wrap">
+<p><strong>مدونة SOLO</strong> — ألعاب، شحن، تقنية، ذكاء اصطناعي وربح من الإنترنت، بمعلومات موثقة بمصادرها.</p>
+<p><a href="/about/">من نحن</a><a href="/contribute/">ساهم في المدونة</a><a href="/editorial-policy/">سياسة النشر والتحرير</a><a href="/license/">الترخيص</a><a href="/privacy/">سياسة الخصوصية</a><a href="/contact/">اتصل بنا</a><a href="/terms/">شروط الاستخدام</a></p>
+<p>المحتوى مرخّص بموجب <a href="/license/">CC BY-SA 4.0</a> ما لم يُذكر خلاف ذلك — يمكنك إعادة استخدامه مع نسبة العمل لمصدره وبنفس الترخيص.</p>
+<p>قد تحتوي بعض المقالات على روابط شراء؛ عند الشراء عبرها قد نحصل على عمولة دون أي تكلفة إضافية عليك.</p>
+</div></footer>
+</body>
+</html>
